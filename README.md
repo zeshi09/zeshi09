@@ -1,42 +1,37 @@
-<!-- Обязательно переименуйте файл в README.md и поместите в репо zeshi09/zeshi09 -->
+# blackzeshi
 
-<!-- Заголовок / Приветствие -->
-# Hey, i'm blackzeshi! <img src="https://media.giphy.com/media/l2JehQ2GitHGdVG9y/giphy.gif" width="60" alt="cat waving" />
+**AppSec Engineer** · **Systems & Tooling Developer** · **NixOS / Wayland (`niri`)**
 
-<!-- Граффити-стайл баннер (примерный, можно заменить на свой) -->
-<img src="https://media.giphy.com/media/3o7btQk5jy6jpttCZa/giphy.gif" alt="Graffiti animation" width="600" />
+I break applications, harden AI agents, and build fast local-first developer & Linux desktop tools in **Rust**, **Go**, and **TypeScript**.
 
----
-
-## Whoami
-- Appsec
-- Vibe coder (lol)
-- Go, Rust
-- NixOS, Linux fan
-- A little musician
-
-
-> **Good vibes for u**
-> ```
-> /\__/\ 
-> (=^.^=)
-> (")(")_/
-> ```
+[Website](https://zeshi09.github.io) · [Telegram](https://t.me/blackzeshi) · [Email](mailto:sergey_zhuzhgov@mail.ru)
 
 ---
 
-## Stats
-<!-- Карточка со статистикой (Commits, Stars и проч.) -->
-[![Zeshi's GitHub stats](https://github-readme-stats.vercel.app/api?username=zeshi09&show_icons=true&theme=dracula)](https://github.com/zeshi09)
+### Selected Projects
 
-<!-- Топ языков (по объёму кода в публичных репозиториях) -->
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zeshi09&layout=compact&theme=dracula)](https://github.com/zeshi09)
+| Project | Stack | What it does |
+| --- | --- | --- |
+| [**zeshicast**](https://github.com/zeshi09/zeshicast) | `Rust` `GTK4` `Wayland` | Raycast-like launcher & service daemon for `niri` — built-in notification daemon, MPRIS media, text+image clipboard history, and extensions ([kube](https://github.com/zeshi09/zeshicast-kube), [docker](https://github.com/zeshi09/zeshicast-docker), [gh](https://github.com/zeshi09/zeshicast-gh)). |
+| [**pi-lcm-v2**](https://github.com/zeshi09/pi-lcm-v2) | `TypeScript` `SQLite FTS5` | Lossless Context Management v2 for Pi Coding Agent — hierarchical DAG compaction with zero native runtime dependencies and local-first privacy. |
+| [**pi-monty-sandbox**](https://github.com/zeshi09/pi-monty-sandbox) | `TypeScript` `Rust VM` | Crash-isolated Python 3.15 execution sandbox extension for Pi powered by Pydantic Monty. |
+| [**ai-agent-sec-demo**](https://github.com/zeshi09/ai-agent-sec-demo) | `Python` `AppSec` | Hands-on lab for the talk *"Hacking & Hardening an AI Agent in 60 Minutes"* — indirect prompt injection and deterministic code-level defenses. |
+| [**gofi_se**](https://github.com/zeshi09/gofi_se) | `Go` `TUI` `Nix` | Terminal TUI launcher inspired by Clipse, installable via Nix flake. |
+| [**zeshifyd**](https://github.com/zeshi09/zeshifyd) | `Go` `D-Bus` | Lightweight Wayland notification daemon with JSON output and `zeshifyctl` CLI for Waybar. |
+| [**ipenrich**](https://github.com/zeshi09/ipenrich) | `Go` `TUI` | Terminal IP enrichment dashboard for server logs (GeoIP, AbuseIPDB, VirusTotal). |
+| [**NixOS**](https://github.com/zeshi09/NixOS) | `Nix` `Linux` | Declarative NixOS workstation configuration and dotfiles. |
 
 ---
 
-<!-- Блок: как связаться или что-то ещё -->
-### Text me
-- **Telegram**: [@blackzeshi](#)
-- **Email**: [mail](mailto:sergey_zhuzhgov@mail.ru)  
+### Focus & Stack
 
-<!-- end of README -->
+- **Security:** Application Security, AI Agent Security & Sandboxing, Offensive/Defensive Automation, Frida
+- **Languages:** Rust, Go, TypeScript, Python, Nix
+- **Environment:** NixOS, Wayland (`niri`), terminal-first workflows
+- **Off the keyboard:** Hip-hop, making music, art, and good vibes
+
+```text
+ /\__/\
+(=^.^=)   take care of yourself and your close ones
+(")(")_/
+```
